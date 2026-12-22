@@ -4,7 +4,9 @@ A beginner-friendly network troubleshooting website built with React and TypeScr
 
 ## Start using the website
 
-The production website is prebuilt in [docs/](docs/). To publish with GitHub Pages, open [Settings → Pages](https://github.com/himanshukawale24/NetSage-AI/settings/pages), choose **Deploy from a branch**, select **main** and **/docs**, and save. GitHub publishes the URL when the deployment is complete.
+**[Launch NetSage AI — Live Demo](https://himanshukawale24.github.io/NetSage-AI/)**
+
+The public GitHub Pages site is served from the prebuilt [docs/](docs/) directory on the main branch. No installation or API key is needed for guided troubleshooting and lab demonstrations.
 
 - Guided diagnosis: enter a problem or select a category, answer three questions, then follow a plain-language checklist.
 - Network lab: browse and filter all 30 reviewed cases, inspect illustrated topology and the saved AI/human/rule findings.
