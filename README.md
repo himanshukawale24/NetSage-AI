@@ -1,4 +1,51 @@
-# NetSage AI
+# NetSage AI 2.0
+
+A beginner-friendly network troubleshooting website built with React and TypeScript, backed by the original Python diagnostic project. The public website works without a paid AI service or a backend.
+
+## Start using the website
+
+The production website is prebuilt in [docs/](docs/). To publish with GitHub Pages, open [Settings → Pages](https://github.com/himanshukawale24/NetSage-AI/settings/pages), choose **Deploy from a branch**, select **main** and **/docs**, and save. GitHub publishes the URL when the deployment is complete.
+
+- Guided diagnosis: enter a problem or select a category, answer three questions, then follow a plain-language checklist.
+- Network lab: browse and filter all 30 reviewed cases, inspect illustrated topology and the saved AI/human/rule findings.
+- Advanced diagnostics: match recorded evidence in the static demo or run the Python checker using the local backend.
+- Evaluation, local history, downloadable text reports, mobile layout, and light/dark themes.
+
+The static edition does not call Gemini or inspect live networks. It guides users using deterministic categories; saved AI outputs are clearly marked. The analytics describe the educational cases, not real-world accuracy.
+
+## Run the website in Codespaces or locally
+
+Requires Python 3.12 and Node.js 22.12 or later (Node 24 recommended).
+
+```bash
+python -m pip install -r requirements-web.txt
+python backend/export_data.py
+cd frontend
+npm ci
+npm run build
+cd ..
+python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
+```
+
+Open http://127.0.0.1:8000 (in Codespaces, forward port 8000 and open the forwarded URL; bind to 0.0.0.0 if port forwarding requires it). Keep an AI-enabled backend private. Public forwarded URLs are not configured for AI requests.
+
+For frontend development, run `npm run dev` in frontend. For GitHub Pages updates, regenerate the dataset and build, then refresh the contents of docs/ with frontend/dist/ and keep docs/.nojekyll.
+
+### Optional local Gemini
+
+Install requirements-ai.txt as well. Set GEMINI_API_KEY and GEMINI_MODEL as environment variables before launching the private local backend. The Advanced Diagnostics page checks local API availability and enables an optional Gemini assistant. Requests are sent only with the user's action; never enter passwords, credentials or sensitive logs. Live AI needs your own key and may use API credits. All suggestions require human verification.
+
+### Run tests
+
+```bash
+python -m unittest discover -s tests -v
+cd frontend
+npm run build
+```
+
+---
+
+## Original internship project
 
 A network troubleshooting lab that compares Python rules with saved Gemini diagnoses and a human review of each case. Explore 30 examples across VLANs, gateways, DHCP, DNS, routing, ACLs, NAT and wireless networks.
 
