@@ -1,0 +1,8 @@
+{
+    "root_cause": "The router interface is down",
+    "confidence": "High",
+    "evidence": "show ip interface brief indicates interface down",
+    "osi_layer": "Layer 1",
+    "next_command": "show interface",
+    "fix_steps": "Check physical cabling and execute no shutdown on the interface under configuration mode"
+}

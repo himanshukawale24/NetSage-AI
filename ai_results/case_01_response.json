@@ -1,0 +1,8 @@
+{
+    "root_cause": "The switch port connected to the PC is assigned to the wrong VLAN",
+    "confidence": "High",
+    "evidence": "show vlan brief shows that the port is assigned to the wrong VLAN",
+    "osi_layer": "Layer 2",
+    "next_command": "show vlan brief",
+    "fix_steps": "Assign the switch port connected to the PC to the correct VLAN and verify VLAN configuration using show vlan brief"
+}

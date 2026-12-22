@@ -1,0 +1,8 @@
+{
+    "root_cause": "Possible DHCP pool exhaustion or address allocation limits",
+    "confidence": "Low",
+    "evidence": "Only 'show ip dhcp binding' command header is provided without detailed binding entries or pool utilization metrics",
+    "osi_layer": "Layer 3",
+    "next_command": "show ip dhcp pool",
+    "fix_steps": "Run 'show ip dhcp pool' to verify available IP addresses, expand the DHCP address scope if exhausted, and ensure proper lease duration settings"
+}

@@ -1,0 +1,31 @@
+case_id,concept,expected_fault,rule_triggered,rule_result,explanation
+1,VLAN,Incorrect VLAN assignment,VLAN Check,FAULT DETECTED,The evidence explicitly indicates a VLAN configuration problem.
+2,VLAN,Missing router subinterface,Subinterface Check,FAULT DETECTED,The evidence explicitly states that the required router subinterface is missing.
+3,VLAN,Trunk misconfiguration,VLAN Check,FAULT DETECTED,The evidence explicitly indicates a VLAN configuration problem.
+4,VLAN,Missing VLAN,VLAN Check,FAULT DETECTED,The evidence explicitly indicates a VLAN configuration problem.
+5,Gateway,Incorrect default gateway,Gateway Check,FAULT DETECTED,The evidence indicates an incorrect default gateway configuration.
+6,Gateway,Gateway interface down,Interface Check,FAULT DETECTED,The evidence explicitly indicates that the relevant interface is down.
+7,Gateway,Gateway mismatch,Gateway Check,FAULT DETECTED,The evidence indicates an incorrect default gateway configuration.
+8,Gateway,Duplicate gateway configuration,Gateway Check,FAULT DETECTED,The evidence indicates an incorrect default gateway configuration.
+9,DHCP,Missing DHCP pool,DHCP Check,FAULT DETECTED,The evidence explicitly indicates a DHCP configuration problem.
+10,DHCP,DHCP pool exhausted,DHCP Check,REVIEW REQUIRED,"DHCP binding information is provided, but the available evidence does not directly identify the fault."
+11,DHCP,Incorrect DHCP network,DHCP Check,FAULT DETECTED,The evidence explicitly indicates a DHCP configuration problem.
+12,DHCP,Missing helper-address,DHCP Check,FAULT DETECTED,The evidence explicitly indicates a DHCP configuration problem.
+13,DNS,DNS server unreachable,DNS Check,FAULT DETECTED,The evidence explicitly indicates a DNS configuration or resolution problem.
+14,DNS,Incorrect DNS entry,DNS Check,FAULT DETECTED,The evidence explicitly indicates a DNS configuration or resolution problem.
+15,DNS,Wrong DNS configuration,DNS Check,FAULT DETECTED,The evidence explicitly indicates a DNS configuration or resolution problem.
+16,Routing,Missing static route,Routing Check,FAULT DETECTED,The evidence explicitly indicates a missing routing entry.
+17,Routing,OSPF area mismatch,Routing Check,REVIEW REQUIRED,"OSPF neighbor information is provided, but the actual neighbor state is not included."
+18,Routing,Incorrect route summarization,Routing Check,REVIEW REQUIRED,"Routing table evidence is provided, but the specific fault cannot be confirmed."
+19,Routing,AS number mismatch,Routing Check,REVIEW REQUIRED,"EIGRP neighbor information is provided, but the actual neighbor state is not included."
+20,Routing,STP issue affecting routing,Routing Check,REVIEW REQUIRED,Insufficient routing evidence.
+21,ACL,ACL denying traffic,ACL Check,REVIEW REQUIRED,"ACL evidence is provided, but the actual ACL entries and counters are not included."
+22,ACL,Wrong ACL order,ACL Check,REVIEW REQUIRED,"ACL evidence is provided, but the actual ACL entries and counters are not included."
+23,ACL,Port blocked by ACL,ACL Check,REVIEW REQUIRED,"ACL evidence is provided, but the actual ACL entries and counters are not included."
+24,ACL,Incorrect ACL applied,ACL Check,REVIEW REQUIRED,"ACL evidence is provided, but the actual ACL entries and counters are not included."
+25,NAT,Missing NAT rule,NAT Check,REVIEW REQUIRED,"NAT evidence is provided, but the actual translation/statistics values are not included."
+26,NAT,Incorrect ACL for NAT,NAT Check,REVIEW REQUIRED,Insufficient NAT evidence.
+27,NAT,NAT overload missing,NAT Check,REVIEW REQUIRED,"NAT evidence is provided, but the actual translation/statistics values are not included."
+28,Wireless,Wrong SSID,Wireless Check,REVIEW REQUIRED,"Wireless status evidence is provided, but the actual wireless state is not shown."
+29,Wireless,DHCP issue on WLAN,Wireless Check,REVIEW REQUIRED,Insufficient wireless evidence.
+30,Wireless,Wrong WPA key,Wireless Check,REVIEW REQUIRED,"Wireless security evidence is provided, but the actual security configuration is not shown."

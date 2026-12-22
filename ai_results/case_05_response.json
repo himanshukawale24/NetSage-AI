@@ -1,0 +1,8 @@
+{
+    "root_cause": "Incorrect default gateway configured on the PC",
+    "confidence": "High",
+    "evidence": "ipconfig output indicates wrong gateway",
+    "osi_layer": "Layer 3",
+    "next_command": "ipconfig /all",
+    "fix_steps": "Update the default gateway setting on the PC to match the IP address of R1 interface and verify connectivity."
+}

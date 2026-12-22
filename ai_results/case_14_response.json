@@ -1,0 +1,8 @@
+{
+    "root_cause": "Incorrect host table entry mapping the requested domain to the wrong IP address",
+    "confidence": "High",
+    "evidence": "show hosts output contains an incorrect record",
+    "osi_layer": "Layer 7",
+    "next_command": "show hosts",
+    "fix_steps": "Remove or update the invalid host entry using the ip host configuration command and verify hostname resolution"
+}

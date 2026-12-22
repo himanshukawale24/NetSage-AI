@@ -1,0 +1,8 @@
+{
+    "case_id": 10,
+    "concept": "DHCP",
+    "expected_fault": "DHCP pool exhausted",
+    "rule_triggered": "DHCP Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "DHCP binding information is provided, but the available evidence does not directly identify the fault."
+}

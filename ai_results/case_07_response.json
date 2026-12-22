@@ -1,0 +1,8 @@
+{
+    "root_cause": "Default gateway is configured in a different subnet than the PC IP address",
+    "confidence": "High",
+    "evidence": "ipconfig output shows gateway in a different subnet",
+    "osi_layer": "Layer 3",
+    "next_command": "ipconfig /all",
+    "fix_steps": "Reconfigure the PC IP settings so that the default gateway is within the same IP subnet as the PC address"
+}

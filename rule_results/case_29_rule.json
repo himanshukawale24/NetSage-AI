@@ -1,0 +1,8 @@
+{
+    "case_id": 29,
+    "concept": "Wireless",
+    "expected_fault": "DHCP issue on WLAN",
+    "rule_triggered": "Wireless Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "Insufficient wireless evidence."
+}

@@ -1,0 +1,8 @@
+{
+    "root_cause": "EIGRP neighbor relationship is not established between R1 and R2",
+    "confidence": "Medium",
+    "evidence": "show ip eigrp neighbors output contains no established EIGRP neighbors",
+    "osi_layer": "Layer 3",
+    "next_command": "show running-config | section eigrp",
+    "fix_steps": "Check EIGRP AS numbers, network statements, interface IP subnets, and passive interface configurations on both routers to allow neighbor adjacency to form."
+}

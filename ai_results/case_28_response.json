@@ -1,0 +1,8 @@
+{
+    "root_cause": "Insufficient output to determine why WiFi clients cannot connect",
+    "confidence": "Low",
+    "evidence": "The show wireless output contains no operational or configuration details",
+    "osi_layer": "Layer 2",
+    "next_command": "show wireless summary",
+    "fix_steps": "Execute 'show wireless summary' or 'show wlan summary' to inspect AP and WLAN status before applying fixes"
+}

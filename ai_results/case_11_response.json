@@ -1,0 +1,8 @@
+{
+    "root_cause": "Misconfigured DHCP network pool on R1",
+    "confidence": "High",
+    "evidence": "show run shows wrong DHCP network pool configured",
+    "osi_layer": "Layer 3",
+    "next_command": "show running-config | section dhcp",
+    "fix_steps": "Reconfigure the DHCP pool on R1 with the correct network address range and renew the IP address lease on the PC"
+}

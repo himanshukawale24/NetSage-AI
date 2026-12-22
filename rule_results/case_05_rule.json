@@ -1,0 +1,8 @@
+{
+    "case_id": 5,
+    "concept": "Gateway",
+    "expected_fault": "Incorrect default gateway",
+    "rule_triggered": "Gateway Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence indicates an incorrect default gateway configuration."
+}

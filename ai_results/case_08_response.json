@@ -1,0 +1,8 @@
+{
+    "root_cause": "Duplicate IP address conflict with the default gateway",
+    "confidence": "High",
+    "evidence": "show arp output indicates duplicate gateway",
+    "osi_layer": "Layer 3",
+    "next_command": "show ip arp",
+    "fix_steps": "Locate the device sharing the gateway IP address using its MAC address from the ARP table and reconfigure or disconnect it to eliminate the duplicate IP address"
+}

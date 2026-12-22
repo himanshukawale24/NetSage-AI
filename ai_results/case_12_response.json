@@ -1,0 +1,8 @@
+{
+    "root_cause": "Missing ip helper-address configuration on R1 to forward DHCP requests across VLANs",
+    "confidence": "High",
+    "evidence": "show run output shows helper-address absent on the router interface",
+    "osi_layer": "Layer 3",
+    "next_command": "show running-config interface",
+    "fix_steps": "Navigate to the VLAN gateway interface configuration on R1 and add the 'ip helper-address <DHCP_Server_IP>' command"
+}

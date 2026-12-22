@@ -1,0 +1,8 @@
+{
+    "case_id": 18,
+    "concept": "Routing",
+    "expected_fault": "Incorrect route summarization",
+    "rule_triggered": "Routing Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "Routing table evidence is provided, but the specific fault cannot be confirmed."
+}

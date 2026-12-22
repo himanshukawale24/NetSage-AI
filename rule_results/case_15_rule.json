@@ -1,0 +1,8 @@
+{
+    "case_id": 15,
+    "concept": "DNS",
+    "expected_fault": "Wrong DNS configuration",
+    "rule_triggered": "DNS Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence explicitly indicates a DNS configuration or resolution problem."
+}

@@ -1,0 +1,8 @@
+{
+    "case_id": 3,
+    "concept": "VLAN",
+    "expected_fault": "Trunk misconfiguration",
+    "rule_triggered": "VLAN Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence explicitly indicates a VLAN configuration problem."
+}

@@ -1,0 +1,8 @@
+{
+    "case_id": 1,
+    "concept": "VLAN",
+    "expected_fault": "Incorrect VLAN assignment",
+    "rule_triggered": "VLAN Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence explicitly indicates a VLAN configuration problem."
+}

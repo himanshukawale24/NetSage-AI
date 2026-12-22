@@ -1,0 +1,8 @@
+{
+    "case_id": 20,
+    "concept": "Routing",
+    "expected_fault": "STP issue affecting routing",
+    "rule_triggered": "Routing Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "Insufficient routing evidence."
+}

@@ -1,0 +1,8 @@
+{
+    "case_id": 6,
+    "concept": "Gateway",
+    "expected_fault": "Gateway interface down",
+    "rule_triggered": "Interface Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence explicitly indicates that the relevant interface is down."
+}

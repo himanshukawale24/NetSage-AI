@@ -1,0 +1,8 @@
+{
+    "case_id": 13,
+    "concept": "DNS",
+    "expected_fault": "DNS server unreachable",
+    "rule_triggered": "DNS Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence explicitly indicates a DNS configuration or resolution problem."
+}

@@ -1,0 +1,8 @@
+{
+    "root_cause": "The required VLAN is missing on the switch",
+    "confidence": "High",
+    "evidence": "show vlan brief indicates the VLAN is absent",
+    "osi_layer": "Layer 2",
+    "next_command": "show running-config",
+    "fix_steps": "Create the missing VLAN on the switch and assign the port to the correct VLAN"
+}

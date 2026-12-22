@@ -1,0 +1,8 @@
+{
+    "root_cause": "Insufficient evidence to determine why some hosts work and others fail",
+    "confidence": "Low",
+    "evidence": "No configuration output was provided under show run",
+    "osi_layer": "Unknown",
+    "next_command": "show run",
+    "fix_steps": "Provide the full output of show run to inspect router configuration and host settings"
+}

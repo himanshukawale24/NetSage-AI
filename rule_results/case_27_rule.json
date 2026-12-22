@@ -1,0 +1,8 @@
+{
+    "case_id": 27,
+    "concept": "NAT",
+    "expected_fault": "NAT overload missing",
+    "rule_triggered": "NAT Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "NAT evidence is provided, but the actual translation/statistics values are not included."
+}

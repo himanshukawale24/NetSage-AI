@@ -1,0 +1,8 @@
+{
+    "root_cause": "Insufficient evidence provided to determine the specific cause of authentication failure",
+    "confidence": "Low",
+    "evidence": "The output for 'show wireless security' is empty or missing details needed to verify pre-shared keys, RADIUS configuration, or SSID security settings",
+    "osi_layer": "Layer 2",
+    "next_command": "show wireless security",
+    "fix_steps": "Execute 'show wireless security' or check RADIUS/WPA configuration parameters on the AP to verify authentication settings"
+}

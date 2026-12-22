@@ -1,0 +1,8 @@
+{
+    "root_cause": "Missing or inactive NAT translations on router R1",
+    "confidence": "High",
+    "evidence": "The show ip nat translations output is empty, showing no active NAT translations for internal users attempting to access the internet",
+    "osi_layer": "Layer 3",
+    "next_command": "show running-config | section nat",
+    "fix_steps": "Configure NAT overload (PAT) on R1, ensuring ip nat inside and ip nat outside are configured on the correct interfaces and the matching ACL is defined"
+}

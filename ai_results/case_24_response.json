@@ -1,0 +1,8 @@
+{
+    "root_cause": "Insufficient evidence to determine why internet access is denied",
+    "confidence": "Low",
+    "evidence": "The show access-lists output is empty or provides no access-list entries to verify blocking rules",
+    "osi_layer": "Layer 3",
+    "next_command": "show running-config",
+    "fix_steps": "Inspect full router configuration including interface ACL applications, NAT rules, and default routing, then update access control lists to permit valid internet traffic"
+}

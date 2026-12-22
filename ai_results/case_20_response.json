@@ -1,0 +1,8 @@
+{
+    "root_cause": "Insufficient command output to determine the exact cause of slow convergence",
+    "confidence": "Low",
+    "evidence": "No command output text was provided under 'show spanning-tree'",
+    "osi_layer": "Layer 2",
+    "next_command": "show spanning-tree",
+    "fix_steps": "Execute 'show spanning-tree' to inspect the spanning-tree mode and timers, then migrate from standard 802.1D STP to Rapid PVST+ using 'spanning-tree mode rapid-pvst' to improve convergence speed."
+}

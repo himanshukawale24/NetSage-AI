@@ -1,0 +1,8 @@
+{
+    "root_cause": "VLAN 20 is not allowed on the trunk interface",
+    "confidence": "High",
+    "evidence": "show interfaces trunk output shows VLAN not allowed",
+    "osi_layer": "Layer 2",
+    "next_command": "show interfaces trunk",
+    "fix_steps": "Add VLAN 20 to the list of allowed VLANs on the trunk interface using switchport trunk allowed vlan add 20 and verify trunk status"
+}

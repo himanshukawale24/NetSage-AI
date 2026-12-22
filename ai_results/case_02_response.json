@@ -1,0 +1,8 @@
+{
+    "root_cause": "Missing subinterface configuration on the router",
+    "confidence": "High",
+    "evidence": "show run shows missing subinterface needed for inter-VLAN routing",
+    "osi_layer": "Layer 3",
+    "next_command": "show ip interface brief",
+    "fix_steps": "Configure the required subinterface on the router interface with dot1q encapsulation and the correct IP address"
+}

@@ -1,0 +1,8 @@
+{
+    "root_cause": "DHCP server is not issuing IP addresses to connected clients",
+    "confidence": "Medium",
+    "evidence": "show ip dhcp binding output contains no active client bindings",
+    "osi_layer": "Layer 3",
+    "next_command": "show ip dhcp pool",
+    "fix_steps": "Verify DHCP pool configuration on R1, ensure available IP addresses exist in the pool, and check interface IP address configurations."
+}

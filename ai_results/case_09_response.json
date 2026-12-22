@@ -1,0 +1,8 @@
+{
+    "root_cause": "Missing DHCP pool configuration on router R1",
+    "confidence": "High",
+    "evidence": "show ip dhcp pool shows pool missing",
+    "osi_layer": "Layer 7",
+    "next_command": "show running-config | section dhcp",
+    "fix_steps": "Configure the required DHCP pool on R1 with the appropriate network and default-router settings"
+}

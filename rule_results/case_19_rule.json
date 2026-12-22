@@ -1,0 +1,8 @@
+{
+    "case_id": 19,
+    "concept": "Routing",
+    "expected_fault": "AS number mismatch",
+    "rule_triggered": "Routing Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "EIGRP neighbor information is provided, but the actual neighbor state is not included."
+}

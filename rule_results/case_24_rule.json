@@ -1,0 +1,8 @@
+{
+    "case_id": 24,
+    "concept": "ACL",
+    "expected_fault": "Incorrect ACL applied",
+    "rule_triggered": "ACL Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "ACL evidence is provided, but the actual ACL entries and counters are not included."
+}

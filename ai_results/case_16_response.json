@@ -1,0 +1,8 @@
+{
+    "root_cause": "Missing route to the remote network in the routing table",
+    "confidence": "High",
+    "evidence": "show ip route indicates that the route to the remote network is missing",
+    "osi_layer": "Layer 3",
+    "next_command": "show ip route",
+    "fix_steps": "Add a static route or configure a routing protocol to reach the remote network, then verify connectivity"
+}

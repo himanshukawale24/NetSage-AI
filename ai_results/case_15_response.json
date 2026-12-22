@@ -1,0 +1,8 @@
+{
+    "root_cause": "Incorrect DNS server address configured on the PC",
+    "confidence": "High",
+    "evidence": "ipconfig output shows a wrong DNS address while internet connectivity is functional by IP address",
+    "osi_layer": "Layer 7",
+    "next_command": "ipconfig /all",
+    "fix_steps": "Configure the correct DNS server IP address on the PC or DHCP pool and verify domain name resolution using nslookup"
+}

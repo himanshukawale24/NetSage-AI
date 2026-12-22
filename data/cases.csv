@@ -1,0 +1,31 @@
+case_id,symptom,topology_note,show_outputs,expected_fault,osi_layer,concept,severity
+1,PC cannot communicate within VLAN,PC-SW,show vlan brief: wrong VLAN,Incorrect VLAN assignment,Layer 2,VLAN,Medium
+2,Inter-VLAN routing not working,PC-SW-Router,show run: missing subinterface,Missing router subinterface,Layer 3,VLAN,High
+3,Hosts in VLAN 20 unreachable,SW-R1,show interfaces trunk: VLAN not allowed,Trunk misconfiguration,Layer 2,VLAN,Medium
+4,PC gets no connectivity,SW,show vlan brief: VLAN absent,Missing VLAN,Layer 2,VLAN,High
+5,PC cannot reach internet,PC-R1,ipconfig: wrong gateway,Incorrect default gateway,Layer 3,Gateway,High
+6,Ping to gateway fails,PC-SW-R1,show ip interface brief: interface down,Gateway interface down,Layer 3,Gateway,High
+7,Wrong subnet communication,PC-R1,ipconfig: gateway in different subnet,Gateway mismatch,Layer 3,Gateway,Medium
+8,Multiple PCs cannot access server,LAN,show arp: duplicate gateway,Duplicate gateway configuration,Layer 3,Gateway,Medium
+9,PC gets APIPA address,PC-SW-R1,show ip dhcp pool: pool missing,Missing DHCP pool,Layer 7,DHCP,High
+10,"Some PCs get IP, others don't",PC-SW-R1,show ip dhcp binding,DHCP pool exhausted,Layer 7,DHCP,Medium
+11,PC gets wrong IP range,PC-R1,show run: wrong DHCP network,Incorrect DHCP network,Layer 7,DHCP,Medium
+12,DHCP requests fail across VLANs,PC-SW-R1,show run: helper-address absent,Missing helper-address,Layer 3,DHCP,High
+13,Domain names not resolving,PC-DNS,nslookup failed,DNS server unreachable,Layer 7,DNS,High
+14,Wrong website opens,PC-DNS,show hosts: incorrect record,Incorrect DNS entry,Layer 7,DNS,Medium
+15,Internet works by IP only,PC-DNS,ipconfig: wrong DNS address,Wrong DNS configuration,Layer 7,DNS,Medium
+16,Remote network unreachable,R1-R2,show ip route: route missing,Missing static route,Layer 3,Routing,High
+17,OSPF neighbors not forming,R1-R2,show ip ospf neighbor,OSPF area mismatch,Layer 3,Routing,High
+18,Packets looping,R1-R2-R3,show ip route,Incorrect route summarization,Layer 3,Routing,Medium
+19,EIGRP routes absent,R1-R2,show ip eigrp neighbors,AS number mismatch,Layer 3,Routing,High
+20,Network convergence slow,R1-R2-R3,show spanning-tree,STP issue affecting routing,Layer 2,Routing,Low
+21,Server unreachable from VLAN 30,PC-R1-SRV,show access-lists,ACL denying traffic,Layer 3,ACL,High
+22,SSH blocked unexpectedly,R1,show access-lists,Wrong ACL order,Layer 4,ACL,Medium
+23,Only HTTP traffic blocked,PC-SRV,show access-lists,Port blocked by ACL,Layer 4,ACL,Medium
+24,Users denied internet access,R1,show access-lists,Incorrect ACL applied,Layer 3,ACL,High
+25,Internal users cannot access internet,R1-ISP,show ip nat translations,Missing NAT rule,Layer 3,NAT,High
+26,"Some hosts work, others fail",R1,show run,Incorrect ACL for NAT,Layer 3,NAT,Medium
+27,Public IP not translating,R1-ISP,show ip nat statistics,NAT overload missing,Layer 3,NAT,High
+28,WiFi clients cannot connect,AP,show wireless,Wrong SSID,Layer 2,Wireless,Medium
+29,WiFi connected but no internet,AP-R1,show ip dhcp binding,DHCP issue on WLAN,Layer 3,Wireless,Medium
+30,Authentication failure,AP,show wireless security,Wrong WPA key,Layer 7,Wireless,Low

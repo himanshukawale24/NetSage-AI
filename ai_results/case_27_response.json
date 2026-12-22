@@ -1,0 +1,8 @@
+{
+    "root_cause": "Insufficient evidence to determine why the public IP is not translating",
+    "confidence": "Low",
+    "evidence": "The command 'show ip nat statistics' was listed but no command output was provided",
+    "osi_layer": "Layer 3",
+    "next_command": "show ip nat translations",
+    "fix_steps": "Run 'show ip nat translations' and 'show running-config | section nat' to verify NAT interface assignments (nat inside/outside) and translation rules, then correct any configuration errors."
+}

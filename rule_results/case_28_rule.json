@@ -1,0 +1,8 @@
+{
+    "case_id": 28,
+    "concept": "Wireless",
+    "expected_fault": "Wrong SSID",
+    "rule_triggered": "Wireless Check",
+    "rule_result": "REVIEW REQUIRED",
+    "explanation": "Wireless status evidence is provided, but the actual wireless state is not shown."
+}

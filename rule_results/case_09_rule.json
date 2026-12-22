@@ -1,0 +1,8 @@
+{
+    "case_id": 9,
+    "concept": "DHCP",
+    "expected_fault": "Missing DHCP pool",
+    "rule_triggered": "DHCP Check",
+    "rule_result": "FAULT DETECTED",
+    "explanation": "The evidence explicitly indicates a DHCP configuration problem."
+}

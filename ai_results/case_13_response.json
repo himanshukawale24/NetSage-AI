@@ -1,0 +1,8 @@
+{
+    "root_cause": "DNS resolution failure due to unreachable or misconfigured DNS server",
+    "confidence": "Medium",
+    "evidence": "nslookup failed when attempting domain name resolution",
+    "osi_layer": "Layer 7",
+    "next_command": "ipconfig /all",
+    "fix_steps": "Verify the configured DNS server IP address on the client, test connectivity to the DNS server using ping, and ensure the DNS service is running."
+}
